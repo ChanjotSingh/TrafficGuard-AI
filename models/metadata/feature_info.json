@@ -1,0 +1,40 @@
+{
+  "numeric_features": [
+    "Start_Lat",
+    "Start_Lng",
+    "Temperature(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Speed(mph)",
+    "Hour",
+    "DayOfWeek",
+    "Month",
+    "IsWeekend",
+    "IsRushHour",
+    "Road_Feature_Count",
+    "Junction",
+    "Traffic_Signal",
+    "Crossing",
+    "Stop",
+    "Railway",
+    "Roundabout",
+    "Bump",
+    "Give_Way",
+    "Amenity",
+    "Station",
+    "No_Exit",
+    "Traffic_Calming"
+  ],
+  "categorical_features": [
+    "Weather_Category",
+    "DayNight",
+    "State"
+  ],
+  "transformed_feature_count": 84,
+  "risk_labels": [
+    "Low",
+    "Medium",
+    "High"
+  ]
+}

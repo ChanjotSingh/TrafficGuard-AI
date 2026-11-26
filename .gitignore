@@ -1,0 +1,27 @@
+# Raw & large generated datasets (exceeds GitHub 100MB limit)
+Data/Raw/
+data/raw/
+*.csv
+!data/processed/deployment_sample.csv.gz
+!data/processed/dataset_profile.json
+
+# Keep processed deployment sample & metadata, ignore large local caches
+data/processed/cleaned_full.parquet
+data/processed/cleaned_sample.parquet
+data/processed/*.csv
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

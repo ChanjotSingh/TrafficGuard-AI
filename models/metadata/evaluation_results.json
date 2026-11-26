@@ -1,0 +1,516 @@
+{
+  "train_rows": 79999,
+  "test_rows": 20000,
+  "total_sample_rows": 99999,
+  "class_distribution": {
+    "Low": 80449,
+    "Medium": 16879,
+    "High": 2671
+  },
+  "selection_criterion": "0.60 * F1_Macro + 0.40 * F1_Weighted",
+  "best_model": "XGBoost",
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.4907,
+      "precision_macro": 0.4068,
+      "recall_macro": 0.5082,
+      "f1_macro": 0.3622,
+      "precision_weighted": 0.764,
+      "recall_weighted": 0.4907,
+      "f1_weighted": 0.5688,
+      "cv_f1_macro": 0.3646,
+      "selection_score": 0.4448,
+      "train_time_sec": 4.27,
+      "confusion_matrix": [
+        [
+          7832,
+          4387,
+          3871
+        ],
+        [
+          858,
+          1696,
+          822
+        ],
+        [
+          104,
+          144,
+          286
+        ]
+      ],
+      "classification_report": {
+        "Low": {
+          "precision": 0.8906072322037754,
+          "recall": 0.4867619639527657,
+          "f1-score": 0.6294807908696352,
+          "support": 16090.0
+        },
+        "Medium": {
+          "precision": 0.27236229323912,
+          "recall": 0.5023696682464455,
+          "f1-score": 0.3532229511610955,
+          "support": 3376.0
+        },
+        "High": {
+          "precision": 0.057441253263707574,
+          "recall": 0.5355805243445693,
+          "f1-score": 0.10375476147288228,
+          "support": 534.0
+        },
+        "accuracy": 0.4907,
+        "macro avg": {
+          "precision": 0.40680359290220097,
+          "recall": 0.5082373855145935,
+          "f1-score": 0.36215283450120433,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.7640019548688418,
+          "recall": 0.4907,
+          "f1-score": 0.5688115825419403,
+          "support": 20000.0
+        }
+      }
+    },
+    {
+      "model_name": "Decision Tree",
+      "accuracy": 0.502,
+      "precision_macro": 0.4175,
+      "recall_macro": 0.5124,
+      "f1_macro": 0.3729,
+      "precision_weighted": 0.7706,
+      "recall_weighted": 0.502,
+      "f1_weighted": 0.5832,
+      "cv_f1_macro": 0.3482,
+      "selection_score": 0.457,
+      "train_time_sec": 1.1,
+      "confusion_matrix": [
+        [
+          8065,
+          3655,
+          4370
+        ],
+        [
+          859,
+          1689,
+          828
+        ],
+        [
+          124,
+          124,
+          286
+        ]
+      ],
+      "classification_report": {
+        "Low": {
+          "precision": 0.8913572060123784,
+          "recall": 0.5012430080795525,
+          "f1-score": 0.6416580475773729,
+          "support": 16090.0
+        },
+        "Medium": {
+          "precision": 0.30888807607900515,
+          "recall": 0.5002962085308057,
+          "f1-score": 0.3819538670284939,
+          "support": 3376.0
+        },
+        "High": {
+          "precision": 0.05215171407731583,
+          "recall": 0.5355805243445693,
+          "f1-score": 0.09504818876703224,
+          "support": 534.0
+        },
+        "accuracy": 0.502,
+        "macro avg": {
+          "precision": 0.4174656653895665,
+          "recall": 0.5123732469849759,
+          "f1-score": 0.3728867011242997,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.7706296302449589,
+          "recall": 0.502,
+          "f1-score": 0.583225498670486,
+          "support": 20000.0
+        }
+      }
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.5641,
+      "precision_macro": 0.4337,
+      "recall_macro": 0.552,
+      "f1_macro": 0.4112,
+      "precision_weighted": 0.7884,
+      "recall_weighted": 0.5641,
+      "f1_weighted": 0.6306,
+      "cv_f1_macro": 0.4092,
+      "selection_score": 0.4989,
+      "train_time_sec": 1.51,
+      "confusion_matrix": [
+        [
+          8974,
+          4176,
+          2940
+        ],
+        [
+          759,
+          2045,
+          572
+        ],
+        [
+          126,
+          145,
+          263
+        ]
+      ],
+      "classification_report": {
+        "Low": {
+          "precision": 0.910234303681915,
+          "recall": 0.5577377252952144,
+          "f1-score": 0.691664418667386,
+          "support": 16090.0
+        },
+        "Medium": {
+          "precision": 0.3212378259503613,
+          "recall": 0.6057464454976303,
+          "f1-score": 0.4198316567439951,
+          "support": 3376.0
+        },
+        "High": {
+          "precision": 0.06966887417218542,
+          "recall": 0.49250936329588013,
+          "f1-score": 0.12207008586679044,
+          "support": 534.0
+        },
+        "accuracy": 0.5641,
+        "macro avg": {
+          "precision": 0.4337136679348206,
+          "recall": 0.5519978446962416,
+          "f1-score": 0.4111887204260572,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.788368601272919,
+          "recall": 0.5641,
+          "f1-score": 0.6305708797689417,
+          "support": 20000.0
+        }
+      }
+    },
+    {
+      "model_name": "XGBoost",
+      "accuracy": 0.6055,
+      "precision_macro": 0.4472,
+      "recall_macro": 0.5708,
+      "f1_macro": 0.4376,
+      "precision_weighted": 0.7984,
+      "recall_weighted": 0.6055,
+      "f1_weighted": 0.6634,
+      "cv_f1_macro": 0.3763,
+      "selection_score": 0.5279,
+      "train_time_sec": 2.78,
+      "confusion_matrix": [
+        [
+          9652,
+          4076,
+          2362
+        ],
+        [
+          729,
+          2213,
+          434
+        ],
+        [
+          137,
+          153,
+          244
+        ]
+      ],
+      "classification_report": {
+        "Low": {
+          "precision": 0.9176649553146986,
+          "recall": 0.5998756991920448,
+          "f1-score": 0.7254960914010824,
+          "support": 16090.0
+        },
+        "Medium": {
+          "precision": 0.3435268550139708,
+          "recall": 0.6555094786729858,
+          "f1-score": 0.45080464453045427,
+          "support": 3376.0
+        },
+        "High": {
+          "precision": 0.08026315789473684,
+          "recall": 0.45692883895131087,
+          "f1-score": 0.1365416899832121,
+          "support": 534.0
+        },
+        "accuracy": 0.60545,
+        "macro avg": {
+          "precision": 0.4471516560744688,
+          "recall": 0.5707713389387805,
+          "f1-score": 0.43761414197158294,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.7983918159928228,
+          "recall": 0.60545,
+          "f1-score": 0.6634030926514631,
+          "support": 20000.0
+        }
+      }
+    }
+  ],
+  "feature_importances": {
+    "Logistic Regression": [
+      {
+        "feature": "cat__State_DE",
+        "importance": 1.42446
+      },
+      {
+        "feature": "cat__State_MN",
+        "importance": 1.17791
+      },
+      {
+        "feature": "cat__State_AR",
+        "importance": 1.16582
+      },
+      {
+        "feature": "cat__State_WY",
+        "importance": 1.12579
+      },
+      {
+        "feature": "cat__State_ND",
+        "importance": 1.11064
+      },
+      {
+        "feature": "cat__State_CA",
+        "importance": 1.10882
+      },
+      {
+        "feature": "cat__State_CO",
+        "importance": 0.99517
+      },
+      {
+        "feature": "cat__State_WA",
+        "importance": 0.98649
+      },
+      {
+        "feature": "cat__State_OK",
+        "importance": 0.98031
+      },
+      {
+        "feature": "cat__State_ID",
+        "importance": 0.93731
+      },
+      {
+        "feature": "cat__State_UT",
+        "importance": 0.91374
+      },
+      {
+        "feature": "cat__State_NV",
+        "importance": 0.86598
+      },
+      {
+        "feature": "cat__State_WV",
+        "importance": 0.81677
+      },
+      {
+        "feature": "cat__State_NM",
+        "importance": 0.70907
+      },
+      {
+        "feature": "cat__State_MD",
+        "importance": 0.53263
+      }
+    ],
+    "Decision Tree": [
+      {
+        "feature": "num__Start_Lat",
+        "importance": 0.18421
+      },
+      {
+        "feature": "num__Start_Lng",
+        "importance": 0.17313
+      },
+      {
+        "feature": "num__Hour",
+        "importance": 0.11167
+      },
+      {
+        "feature": "num__Pressure(in)",
+        "importance": 0.09469
+      },
+      {
+        "feature": "cat__State_CA",
+        "importance": 0.07599
+      },
+      {
+        "feature": "num__Crossing",
+        "importance": 0.04482
+      },
+      {
+        "feature": "num__Wind_Speed(mph)",
+        "importance": 0.04083
+      },
+      {
+        "feature": "num__Temperature(F)",
+        "importance": 0.0337
+      },
+      {
+        "feature": "num__Humidity(%)",
+        "importance": 0.02884
+      },
+      {
+        "feature": "num__Traffic_Signal",
+        "importance": 0.02248
+      },
+      {
+        "feature": "cat__State_GA",
+        "importance": 0.02151
+      },
+      {
+        "feature": "cat__State_MN",
+        "importance": 0.02084
+      },
+      {
+        "feature": "cat__State_IL",
+        "importance": 0.01901
+      },
+      {
+        "feature": "num__Month",
+        "importance": 0.01835
+      },
+      {
+        "feature": "cat__State_AR",
+        "importance": 0.01228
+      }
+    ],
+    "Random Forest": [
+      {
+        "feature": "num__Start_Lng",
+        "importance": 0.13657
+      },
+      {
+        "feature": "num__Start_Lat",
+        "importance": 0.13314
+      },
+      {
+        "feature": "num__Pressure(in)",
+        "importance": 0.08007
+      },
+      {
+        "feature": "num__Hour",
+        "importance": 0.07116
+      },
+      {
+        "feature": "num__Wind_Speed(mph)",
+        "importance": 0.0506
+      },
+      {
+        "feature": "num__Temperature(F)",
+        "importance": 0.04905
+      },
+      {
+        "feature": "cat__State_CA",
+        "importance": 0.04506
+      },
+      {
+        "feature": "num__Humidity(%)",
+        "importance": 0.04444
+      },
+      {
+        "feature": "num__Month",
+        "importance": 0.03275
+      },
+      {
+        "feature": "num__DayOfWeek",
+        "importance": 0.02793
+      },
+      {
+        "feature": "num__Road_Feature_Count",
+        "importance": 0.02744
+      },
+      {
+        "feature": "num__Crossing",
+        "importance": 0.0241
+      },
+      {
+        "feature": "num__IsRushHour",
+        "importance": 0.01827
+      },
+      {
+        "feature": "num__Traffic_Signal",
+        "importance": 0.01769
+      },
+      {
+        "feature": "cat__DayNight_Day",
+        "importance": 0.0158
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "cat__State_CA",
+        "importance": 0.0704
+      },
+      {
+        "feature": "cat__State_MN",
+        "importance": 0.03859
+      },
+      {
+        "feature": "num__Crossing",
+        "importance": 0.03231
+      },
+      {
+        "feature": "cat__State_GA",
+        "importance": 0.03112
+      },
+      {
+        "feature": "cat__State_SC",
+        "importance": 0.02905
+      },
+      {
+        "feature": "cat__State_AR",
+        "importance": 0.02537
+      },
+      {
+        "feature": "cat__DayNight_Night",
+        "importance": 0.02333
+      },
+      {
+        "feature": "cat__State_IL",
+        "importance": 0.0216
+      },
+      {
+        "feature": "cat__State_IN",
+        "importance": 0.02076
+      },
+      {
+        "feature": "cat__State_DE",
+        "importance": 0.01737
+      },
+      {
+        "feature": "cat__State_FL",
+        "importance": 0.01728
+      },
+      {
+        "feature": "cat__State_OR",
+        "importance": 0.0171
+      },
+      {
+        "feature": "cat__State_KY",
+        "importance": 0.01553
+      },
+      {
+        "feature": "num__IsRushHour",
+        "importance": 0.01538
+      },
+      {
+        "feature": "cat__State_AZ",
+        "importance": 0.0151
+      }
+    ]
+  }
+}
